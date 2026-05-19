@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "quero-criar-um-app-de-celular",
-    "slug": "quero-criar-um-app-de-celular",
+    "name": "Anotações Flash",
+    "slug": "anotacoes-flash",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
